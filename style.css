@@ -1,0 +1,212 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f5f4f0;
+    color: #203c33;
+    font-family: Arial, sans-serif;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.container, .header-content, .footer-content {
+    max-width: 1100px;
+    margin: auto;
+}
+
+header {
+    background: white;
+    padding: 12px 20px;
+}
+
+.header-content, .footer-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo img {
+    width: 85px;
+    height: 55px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+header nav a {
+    padding: 10px 15px;
+    border-radius: 25px;
+}
+
+header nav a:hover, header nav .active {
+    background: #203c33;
+    color: white;
+}
+
+.intro {
+    background: #203c33;
+    color: white;
+    padding: 50px 25px;
+}
+
+.intro h1 {
+    font-size: 36px;
+    margin: 0 0 15px;
+}
+
+.intro p {
+    max-width: 650px;
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.trails {
+    padding: 35px 20px 15px;
+}
+
+.trail-card {
+    display: grid;
+    grid-template-columns: 28% 72%;
+    background: white;
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 25px;
+}
+
+.trail-card:hover {
+    border-color: #ad6b40;
+}
+
+.trail-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.trail-info {
+    padding: 25px;
+}
+
+.trail-info h2 {
+    font-size: 26px;
+    margin: 0 0 6px;
+}
+
+.location {
+    color: #777;
+    font-size: 13px;
+    margin: 0 0 15px;
+    line-height: 1.5;
+}
+
+.location a {
+    color: #ad6b40;
+}
+
+.location a:hover {
+    text-decoration: underline;
+}
+
+.details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.details span {
+    background: #eef2ef;
+    padding: 8px;
+    border-radius: 5px;
+    font-size: 13px;
+}
+
+.details .easy {
+    background: #dcefe0;
+}
+
+.details .moderate {
+    background: #fff0cc;
+}
+
+.details .difficult {
+    background: #f5dddd;
+}
+
+.trail-info p, li {
+    line-height: 1.5;
+}
+
+.trail-info h3 {
+    margin: 15px 0 5px;
+    font-size: 18px;
+}
+
+.trail-info ul {
+    padding-left: 20px;
+    margin: 0;
+}
+
+footer {
+    background: #203c33;
+    color: white;
+    padding: 25px 20px;
+}
+
+footer p {
+    margin: 0;
+}
+
+footer nav a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 700px) {
+    .header-content, .footer-content {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    header nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .trail-card {
+        grid-template-columns: 1fr;
+    }
+
+    .trail-image {
+        height: 230px;
+    }
+
+    .trail-info {
+        padding: 20px;
+    }
+
+    .intro h1 {
+        font-size: 28px;
+    }
+}
